@@ -1,0 +1,27 @@
+### Get all students
+GET https://localhost:5001/students
+
+### Create student
+POST https://localhost:5001/students
+Content-Type: application/json
+
+{
+  "name": "Terje",
+  "age": 49
+}
+
+### Get student by id
+GET https://localhost:5001/students/1
+
+
+### Update student
+PUT https://localhost:5001/students/1
+Content-Type: application/json
+
+{
+  "name": "Oppdatert navn",
+  "age": 50
+}
+
+### Delete student
+DELETE https://localhost:5001/students/1
